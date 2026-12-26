@@ -47,6 +47,7 @@
     "ORIGIN": "https://opengym.leon-drewitz-862.workers.dev",
     "RP_NAME": "openGym",
     "ALLOW_GUEST": "0",
+    "INVITE_ONLY": "1",
     "AUDIT_IP": "off"
   },
   "dev": {
